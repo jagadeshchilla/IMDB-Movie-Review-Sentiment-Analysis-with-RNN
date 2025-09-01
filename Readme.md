@@ -9,6 +9,10 @@
 
 This project implements a Simple RNN (Recurrent Neural Network) model for sentiment analysis on IMDB movie reviews. The model is capable of classifying movie reviews as either positive or negative, making it a binary classification task.
 
+## 🌐 Live Demo
+
+Try out the live application here: [IMDB Sentiment Analysis Demo](https://imdb-movie-review-sentiment-analysis-with-rnn-gfsfynq6ardanypm.streamlit.app/)
+
 ## 🚀 Features
 
 - Pre-trained RNN model for sentiment analysis
